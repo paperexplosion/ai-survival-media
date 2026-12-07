@@ -103,6 +103,7 @@ SNSで「スタートAI詐欺」という言葉を見かける機会が増えま
 
 - [ai 詐欺広告とは？手口と日本での被害傾向を解説](/blog/ai-scam-ad-cases-japan)
 
+- [aiスキルアカデミー詐欺｜契約前に見抜くチェックポイント](/blog/ai-school-scam-warning-signs)
 ## 出典・参考資料
 
 2. [【2026年8月最新】怪しいAIセミナーの見分け方5選｜無料vs有料の違い・失敗しないAI学習法を完全ガイド](https://genai-ai.co.jp/ai-kanri/blog/cc-ai-seminar-guide-2/)（参照日：2026年10月26日）

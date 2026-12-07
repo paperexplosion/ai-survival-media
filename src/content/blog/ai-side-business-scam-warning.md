@@ -120,6 +120,7 @@ AI副業の詐欺というと、どこか遠い世界の出来事のように感
 - [AI投資詐欺の手口と見分け方、被害を避ける判断基準](/blog/ai-investment-scam)
 
 - [aiセミナー詐欺の手口と見分け方｜被害を避ける5つの視点](/blog/ai-seminar-school-scam-tactics)
+- [aiスキルアカデミー詐欺｜契約前に見抜くチェックポイント](/blog/ai-school-scam-warning-signs)
 ## 出典・参考資料
 
 2. [AI副業は怪しい？詐欺の見分け方7つと実態を解説！安全な始め方も紹介](https://shift-ai.co.jp/blog/38090/)（参照日：2026年10月11日）
