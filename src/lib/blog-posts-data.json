@@ -1,5 +1,13 @@
 [
   {
+    "slug": "ai-sagi-taisaku",
+    "title": "AI詐欺対策：見分け方と身を守る具体策",
+    "lead": "家族や同僚からの急な依頼や身に覚えのない通知に、立ち止まれずにいませんか。AI詐欺の見分け方と個人情報を渡しすぎない習慣、認証を重ねる備えが分かれば、届いた連絡の真偽を自分で判断できます。",
+    "date": "2026-12-09",
+    "category": "🛡️ AI時代の生存戦略・総論",
+    "image": "/blog-images/ai-sagi-taisaku/cover.jpg"
+  },
+  {
     "slug": "product-20261207-gemini-4-neon-ai-mode-search",
     "title": "Gemini 4 NeonがAIモード検索に登場、何が変わる？",
     "lead": "検索で調べものをしているのに、どのモデルに答えさせるかで迷っていませんか。Gemini 4 Neonを選べる人と選び方が分かれば、既定のモデルのままでよいかを判断できます。",
