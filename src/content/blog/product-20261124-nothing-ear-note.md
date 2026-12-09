@@ -13,6 +13,7 @@ preamble: "AIデバイスの発表が続き、イヤホンに録音や文字起�
 
 ![カバー画像](/blog-images/product-20261124-nothing-ear-note/cover.jpg)
 
+
 ## Nothing Ear Noteはいつ、いくらで出るのか——日本では買える？
 
 ![Ear Noteの発売までの流れ](/blog-images/product-20261124-nothing-ear-note/fig-1.svg)
