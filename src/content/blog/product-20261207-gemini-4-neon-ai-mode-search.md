@@ -13,6 +13,7 @@ preamble: "Google検索のAIモードを動かすモデルとして、Gemini 4 N
 
 ![カバー画像](/blog-images/product-20261207-gemini-4-neon-ai-mode-search/cover.jpg)
 
+
 ## Gemini 4 Neonはいつ・どこで使えるのか、まず何から押さえる
 
 ![Gemini 4 Neonの提供開始と利用の流れ](/blog-images/product-20261207-gemini-4-neon-ai-mode-search/fig-1.svg)
