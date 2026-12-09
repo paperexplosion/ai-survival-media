@@ -13,6 +13,7 @@ preamble: "5.5インチの画面とバッテリーを内蔵したWindows PCが20
 
 ![カバー画像](/blog-images/product-20261205-tenku-pico-5/cover.jpg)
 
+
 ## TENKU PICO 5は何を発表した？13万6800円と発売時期
 
 ![TENKU PICO 5の販売価格比較](/blog-images/product-20261205-tenku-pico-5/fig-1.svg)
