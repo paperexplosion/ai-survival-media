@@ -13,6 +13,7 @@ preamble: "AIエージェントが単発のタスク実行から、セッショ�
 
 ![カバー画像](/blog-images/product-20261122-hermes-agent-update/cover.jpg)
 
+
 ## Hermes Agentの大型アップデートで、何が発表されたのか
 
 ![Hermes Agent大型アップデートの5つの柱](/blog-images/product-20261122-hermes-agent-update/fig-1.svg)
