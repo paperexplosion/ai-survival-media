@@ -13,6 +13,7 @@ preamble: "AIの計算環境は、データセンターから机の上へと移�
 
 ![カバー画像](/blog-images/product-20261125-gigabyte-ai-top-aero/cover.jpg)
 
+
 ## AI TOP AEROは何を発表したのか、価格と発売時期はどこまで出た
 
 ![AI TOP AEROの主要スペック](/blog-images/product-20261125-gigabyte-ai-top-aero/fig-1.svg)
