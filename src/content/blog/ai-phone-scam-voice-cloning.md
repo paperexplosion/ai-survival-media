@@ -13,6 +13,7 @@ preamble: "AIが数秒の音声から本人そっくりに声を作り出せる�
 
 ![カバー画像](/blog-images/ai-phone-scam-voice-cloning/cover.jpg)
 
+
 ## ai電話詐欺とは何か——3秒の声で何が起きるのか
 
 ![AI電話詐欺の流れと手口](/blog-images/ai-phone-scam-voice-cloning/fig-1.svg)
