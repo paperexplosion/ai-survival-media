@@ -13,6 +13,7 @@ preamble: "声そのものを偽装できるAI音声合成の進展で、電話�
 
 ![カバー画像](/blog-images/ai-voice-scam/cover.jpg)
 
+
 ## AI音声の詐欺は、従来のオレオレ詐欺と何が違うのか
 
 ![従来のオレオレ詐欺とAI音声詐欺の違い](/blog-images/ai-voice-scam/fig-1.svg)
