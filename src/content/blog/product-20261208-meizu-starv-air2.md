@@ -13,6 +13,7 @@ preamble: "スマートグラスが翻訳やナビゲーションを視界に重
 
 ![カバー画像](/blog-images/product-20261208-meizu-starv-air2/cover.jpg)
 
+
 ## StarV Air2は何を発表したのか、日本でいつ買えるのか
 
 ![StarV Air2の主なスペックと価格](/blog-images/product-20261208-meizu-starv-air2/fig-1.svg)
