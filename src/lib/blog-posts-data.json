@@ -1,5 +1,13 @@
 [
   {
+    "slug": "product-20261122-hermes-agent-update",
+    "title": "Hermes Agent大型アップデート、複数セッションで何が変わる？",
+    "lead": "複数セッションで会話が目的ごとに分かれると、どこで何を任せ、どう整理するか迷いませんか。今回のHermes Agentの大型アップデートで追加された複数セッションやスケジュールタスクの内容と留意点が分かれば、反復作業を預ける範囲を判断できます。",
+    "date": "2026-12-09",
+    "category": "🎯 AIを武器にするスキル・思考法",
+    "image": "/blog-images/product-20261122-hermes-agent-update/cover.jpg"
+  },
+  {
     "slug": "product-20261123-anthropic-claude-office-tool",
     "title": "Claude搭載 新オフィスツール発表、何が変わる？",
     "lead": "会議メモの整理や日々の集計にAIをどう使うか迷っていませんか。AnthropicのClaude搭載オフィスツール発表で、各ツールが担う範囲と現時点の制約が分かり、何を任せ、どこを人が確かめるかを判断できます。",
