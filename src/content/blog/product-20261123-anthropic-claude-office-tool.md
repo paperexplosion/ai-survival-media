@@ -13,6 +13,7 @@ preamble: "AIを組み込んだオフィスツールの競争が動き出して�
 
 ![カバー画像](/blog-images/product-20261123-anthropic-claude-office-tool/cover.jpg)
 
+
 ## Claude搭載の新オフィスツール、何が発表されたのか
 
 ![Claude新ツールの提供状況](/blog-images/product-20261123-anthropic-claude-office-tool/fig-1.svg)
