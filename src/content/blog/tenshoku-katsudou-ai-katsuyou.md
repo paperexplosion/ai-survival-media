@@ -13,6 +13,7 @@ preamble: "転職活動の現場では、自己分析から書類作成、求人
 
 ![カバー画像](/blog-images/tenshoku-katsudou-ai-katsuyou/cover.jpg)
 
+
 ## 転職活動でAIは何に使える？自己分析から面接練習までの全体像
 
 ![転職活動におけるAI活用の4領域](/blog-images/tenshoku-katsudou-ai-katsuyou/fig-1.svg)
