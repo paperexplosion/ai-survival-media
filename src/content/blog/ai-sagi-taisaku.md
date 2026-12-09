@@ -13,6 +13,7 @@ preamble: "AIが本物そっくりの音声や映像、説得力の高いメッ�
 
 ![カバー画像](/blog-images/ai-sagi-taisaku/cover.jpg)
 
+
 ## AI詐欺の手口はなぜ今、あなたの身近に増えているのか
 
 ![AI詐欺が身近に増える流れ](/blog-images/ai-sagi-taisaku/fig-1.svg)
