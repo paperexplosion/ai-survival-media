@@ -1,5 +1,6 @@
 import blogPostsData from './blog-posts-data.json';
 import mergedPosts from './merged-posts.json';
+import noindexPosts from './noindex-posts.json';
 
 export interface AffiliateLink {
     title: string;
@@ -33,6 +34,12 @@ export interface BlogPost {
 // 近似重複として代表記事へ統合した記事（next.config.js でリダイレクト）は一覧から外す
 const MERGED: Record<string, string> = mergedPosts.redirects;
 const BLOG_POSTS: BlogPost[] = (blogPostsData as BlogPost[]).filter(post => !MERGED[post.slug]);
+
+// 検索に出さない記事（noindex,follow）。サイトには残し、サイトマップからは外す
+const NOINDEX = new Set<string>(noindexPosts.slugs);
+export function isNoindex(slug: string): boolean {
+    return NOINDEX.has(slug);
+}
 
 export function getBlogPost(slug: string): BlogPost | undefined {
     return BLOG_POSTS.find(post => post.slug === slug);

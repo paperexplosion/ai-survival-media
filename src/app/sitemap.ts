@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { getAllBlogPosts } from '@/lib/blog-posts';
+import { getAllBlogPosts, isNoindex } from '@/lib/blog-posts';
 import { CATEGORY_SLUGS, SITE_URL, toIsoJst } from '@/lib/seo';
 
 // 検索エンジンに渡すURLの一覧。
@@ -11,7 +11,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const blogPosts = getAllBlogPosts();
 
   const blogUrls = blogPosts
-    .filter((post) => post.date && post.slug !== 'README')
+    .filter((post) => post.date && post.slug !== 'README' && !isNoindex(post.slug))
     .map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,
       lastModified: new Date(toIsoJst(post.updated) || toIsoJst(post.date) || post.date),
