@@ -13,6 +13,7 @@ preamble: "GmailやGeminiに代表されるように、メールとAIの結び�
 
 ![カバー画像](/blog-images/product-20261128-kagi-mail-gmail-rival/cover.jpg)
 
+
 ## Kagi Mailはいつから使えて、いくらで使えるのか
 
 ![Kagi Mailの料金プラン比較](/blog-images/product-20261128-kagi-mail-gmail-rival/fig-1.svg)
