@@ -13,6 +13,7 @@ preamble: "AIでスタンプを作って販売する人が増え、LINEヤフー
 
 ![カバー画像](/blog-images/line-stamp-ai-kisei/cover.jpg)
 
+
 ## LINEスタンプにAI利用の規制はあるのか、まず確認すべきガイドライン
 
 ![AIスタンプ販売までの確認手順](/blog-images/line-stamp-ai-kisei/fig-1.svg)
