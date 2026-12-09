@@ -1,5 +1,13 @@
 [
   {
+    "slug": "jobs-lost-by-ai-evolution",
+    "title": "AIの進化でなくなる仕事は？段階別に予測する",
+    "lead": "自分の仕事がAIに置き換わるのか不安ではありませんか。代替可能性の試算が技術上の話で実際の雇用増減とは別だと分かれば、定型業務か対人業務かを見極め、今日何を確かめるかを判断できます。",
+    "date": "2026-12-09",
+    "category": "💣 AIと雇用・労働の崩壊",
+    "image": "/blog-images/jobs-lost-by-ai-evolution/cover.jpg"
+  },
+  {
     "slug": "product-20261130-copilot-office-integration",
     "title": "Copilot（Officeアプリ統合版）発表、仕事はどう変わるか",
     "lead": "WordやExcelを開くたび、どこまでAIに任せるべきか迷っていませんか。Officeアプリ統合版Copilotで何がいつから使えるのか、従来のアドイン型との違いや料金・権限の未確定点が分かれば、自社で任せる範囲を判断できます。",
