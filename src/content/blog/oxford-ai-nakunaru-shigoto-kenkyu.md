@@ -13,6 +13,7 @@ preamble: "AIによる仕事の変化をめぐる議論が続いています。�
 
 ![カバー画像](/blog-images/oxford-ai-nakunaru-shigoto-kenkyu/cover.jpg)
 
+
 ## オックスフォード研究はAIでなくなる仕事をどう予測したか
 
 ![オックスフォード研究と出典の予測手法の対比](/blog-images/oxford-ai-nakunaru-shigoto-kenkyu/fig-1.svg)
