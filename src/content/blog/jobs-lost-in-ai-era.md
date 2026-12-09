@@ -13,6 +13,7 @@ preamble: "AIが担える業務の範囲は年々広がり、なくなる仕事�
 
 ![カバー画像](/blog-images/jobs-lost-in-ai-era/cover.jpg)
 
+
 ## AI時代になくなる仕事の予測は、どこから出た数字なのか
 
 ![「なくなる仕事」予測の2つの出どころ](/blog-images/jobs-lost-in-ai-era/fig-1.svg)
