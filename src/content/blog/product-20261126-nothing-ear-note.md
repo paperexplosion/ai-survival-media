@@ -13,6 +13,7 @@ preamble: "AIノート機能を耳元に載せたデバイスが、現実の製�
 
 ![カバー画像](/blog-images/product-20261126-nothing-ear-note/cover.jpg)
 
+
 ## Nothing Ear (note)は12月8日に何を発表したのか
 
 ![Ear (note)の発表から発売まで](/blog-images/product-20261126-nothing-ear-note/fig-1.svg)
