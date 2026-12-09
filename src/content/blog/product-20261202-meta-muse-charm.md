@@ -13,6 +13,7 @@ preamble: "AIエージェントが買い物の窓口になりつつあります�
 
 ![カバー画像](/blog-images/product-20261202-meta-muse-charm/cover.jpg)
 
+
 ## Muse Charmは299ドルでいつ、どこで買えるのか
 
 ![Muse Charmの購入から利用までの流れ](/blog-images/product-20261202-meta-muse-charm/fig-1.svg)
