@@ -13,6 +13,7 @@ preamble: "AWSが文書・表計算・スライドをAI前提で作り直す「Q
 
 ![カバー画像](/blog-images/product-20261201-amazon-quick-suite-ai-workspace/cover.jpg)
 
+
 ## Amazon Quick Suiteはいつから使えるのか、価格と提供条件を先に確認
 
 ![Quick Suiteの提供時期と費用の流れ](/blog-images/product-20261201-amazon-quick-suite-ai-workspace/fig-1.svg)
