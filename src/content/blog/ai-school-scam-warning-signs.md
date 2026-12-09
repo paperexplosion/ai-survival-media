@@ -13,6 +13,7 @@ preamble: "AI講座やスクールを巡る相談は増えており、国民生�
 
 ![カバー画像](/blog-images/ai-school-scam-warning-signs/cover.jpg)
 
+
 ## aiスキルアカデミー詐欺が気になる前に、まず何を確かめるか
 
 ![AIビジネス講座の相談件数と平均契約購入金額](/blog-images/ai-school-scam-warning-signs/fig-1.svg)
