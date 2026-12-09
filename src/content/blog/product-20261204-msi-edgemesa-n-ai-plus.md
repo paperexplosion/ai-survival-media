@@ -13,6 +13,7 @@ preamble: "小型PCの世界が、静かに塗り替えられようとしてい�
 
 ![カバー画像](/blog-images/product-20261204-msi-edgemesa-n-ai-plus/cover.jpg)
 
+
 ## 12月11日にMSIのEdgeMesa N AI+は何を発表したのか
 
 ![EdgeMesa N AI+ 2モデルの違い](/blog-images/product-20261204-msi-edgemesa-n-ai-plus/fig-1.svg)
