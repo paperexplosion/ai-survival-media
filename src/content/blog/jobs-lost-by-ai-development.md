@@ -13,6 +13,7 @@ preamble: "AIの進化で仕事がどう変わるかを考えるとき、銀行�
 
 ![カバー画像](/blog-images/jobs-lost-by-ai-development/cover.jpg)
 
+
 ## AI発達でなくなる仕事は、なぜ「タスク単位」で見るのか
 
 ![AIで変わる仕事の見方：職業単位か業務単位か](/blog-images/jobs-lost-by-ai-development/fig-1.svg)
