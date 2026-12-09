@@ -1,5 +1,13 @@
 [
   {
+    "slug": "product-20261130-copilot-office-integration",
+    "title": "Copilot（Officeアプリ統合版）発表、仕事はどう変わるか",
+    "lead": "WordやExcelを開くたび、どこまでAIに任せるべきか迷っていませんか。Officeアプリ統合版Copilotで何がいつから使えるのか、従来のアドイン型との違いや料金・権限の未確定点が分かれば、自社で任せる範囲を判断できます。",
+    "date": "2026-12-09",
+    "category": "🎯 AIを武器にするスキル・思考法",
+    "image": "/blog-images/product-20261130-copilot-office-integration/cover.jpg"
+  },
+  {
     "slug": "jobs-lost-by-ai-development",
     "title": "AIが発達してなくなる仕事｜具体例と代替の仕組みを解説",
     "lead": "自分の仕事がAIに置き換わるのか不安ではありませんか。AIが発達してなくなる仕事を職業単位ではなく業務単位で捉える視点が分かれば、定型的な作業と判断や対人対応が要る作業を見分け、どこから備えるかを判断できます。",
