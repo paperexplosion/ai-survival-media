@@ -13,6 +13,7 @@ preamble: "会話の文字起こしは、いまや珍しいものではありま
 
 ![カバー画像](/blog-images/product-20261127-softbank-smartglasses-hearing/cover.jpg)
 
+
 ## 聴覚障害者向けスマートグラス文字表示ソリューション、何が発表されたのか
 
 ![スマートグラス導入と利用者評価の主要数値](/blog-images/product-20261127-softbank-smartglasses-hearing/fig-1.svg)
