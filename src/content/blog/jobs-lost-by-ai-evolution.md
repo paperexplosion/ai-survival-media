@@ -13,6 +13,7 @@ preamble: "AIの進化によって仕事がどう変わるのか、関心が集�
 
 ![カバー画像](/blog-images/jobs-lost-by-ai-evolution/cover.jpg)
 
+
 ## AIで仕事がなくなる根拠は、どこまで確かなのか
 
 ![AIによる雇用代替リスクの試算と実際の影響](/blog-images/jobs-lost-by-ai-evolution/fig-1.svg)
