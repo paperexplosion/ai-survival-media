@@ -13,6 +13,7 @@ preamble: "マイクロソフトは2026年11月のIgniteで、Word・Excel・Pow
 
 ![カバー画像](/blog-images/product-20261130-copilot-office-integration/cover.jpg)
 
+
 ## Copilot（Officeアプリ統合版）で、何がいつから使えるのか
 
 ![Copilot Office統合版の提供状況](/blog-images/product-20261130-copilot-office-integration/fig-1.svg)
