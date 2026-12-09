@@ -1,13 +1,5 @@
 [
   {
-    "slug": "product-20261120-msi-edgemesa-n-ai-plus",
-    "title": "MSI EdgeMesa N AI+ 1PFLOPSの小型AI PCの実力",
-    "lead": "机の上のPCで大規模モデルを動かすとき、1PFLOPSや128GBが自分の用途に届くか判断しづらくないですか。MSI EdgeMesa N AI+の性能測定条件が分かれば、購入前に確かめる点を整理できます。",
-    "date": "2026-12-09",
-    "category": "🎯 AIを武器にするスキル・思考法",
-    "image": "/blog-images/product-20261120-msi-edgemesa-n-ai-plus/cover.jpg"
-  },
-  {
     "slug": "20260222-101421",
     "title": "AIが突きつける「生存条件」：この激流、あなたはただ流されるのか",
     "lead": "我々の足元で、地球の地殻が軋むような激しい変化が起きている。それはAI（人工知能）という名の嵐だ。この嵐は、単なる技術革新に留まらない。私たちの「働き方」、日々の「暮らし方」、そして国家の「あり方」そのものを根底から書き換えようとしている。今日、ホッチキス留めノードから届いたニュースの断片は、その壮大な地殻変動の予兆であり、我々一人ひとりの「財布」、日々の糧である「雇用」、そして何よりも大切な「保身」に直結する、冷徹な生存戦略を突きつける警鐘に他ならない。 ",
@@ -2170,8 +2162,8 @@
       "20260309-162600",
       "20260312-224144",
       "20260317-094429",
-      "20260224-201233",
       "20260318-081842",
+      "20260224-201233",
       "20260311-092926",
       "20260317-092337"
     ]
@@ -3030,8 +3022,8 @@
       "20260317-094429",
       "20260317-194054",
       "ai-unemployment-japan",
-      "20260310-201228",
       "20260309-162600",
+      "20260310-201228",
       "20260302-091323",
       "20260318-081842",
       "20260312-224144"
@@ -7367,7 +7359,7 @@
       "20260510-050227",
       "20260429-050246",
       "20260326-201932",
-      "20260319-010236"
+      "20260312-202704"
     ]
   },
   {
@@ -8606,8 +8598,8 @@
       "20260318-081842",
       "20260523-050248",
       "20260326-191001",
-      "20260617-050244",
-      "20260319-010236"
+      "20260319-010236",
+      "20260617-050244"
     ]
   },
   {
@@ -8656,8 +8648,8 @@
       "20260226-175800",
       "20261101-074629",
       "20260531-050200",
-      "stability-is-risk-52-strategy",
       "20261103-104522",
+      "stability-is-risk-52-strategy",
       "20260427-050154"
     ]
   },
@@ -11255,8 +11247,8 @@
       "20261025-065029",
       "20261023-074207",
       "20261029-082855",
-      "20260623-050206",
       "20261022-074048",
+      "20260623-050206",
       "20260326-191001",
       "20260425-050259"
     ]
@@ -17803,12 +17795,12 @@
     "related": [
       "product-20261110-minisforum-t5-max-388",
       "product-20261204-msi-edgemesa-n-ai-plus",
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261205-tenku-pico-5",
       "product-20261007-nano-banana-2-1",
       "product-20261006-tenku-note-pro-ai",
       "product-20261208-meizu-starv-air2",
-      "product-20261020-bee-eclipse-frontier",
-      "product-20261002-legato-ai-hearing-glasses"
+      "product-20261020-bee-eclipse-frontier"
     ]
   },
   {
@@ -17876,7 +17868,7 @@
       "product-20261020-bee-eclipse-frontier",
       "product-20261015-apple-homepod-mini-2026",
       "product-20261124-nothing-ear-note",
-      "product-20261004-meta-muse-charm"
+      "product-20261120-msi-edgemesa-n-ai-plus"
     ]
   },
   {
@@ -18006,8 +17998,8 @@
       "product-20260928-adobe-premiere-android",
       "product-20261020-bee-eclipse-frontier",
       "product-20261025-ainote-2-ai-tablet",
-      "product-20261101-viture-phantom-beast-glasses",
       "product-20261103-xreal-aura-ar-glasses",
+      "product-20261101-viture-phantom-beast-glasses",
       "product-20261019-qwen-glasses-n1"
     ]
   },
@@ -18148,7 +18140,7 @@
       "product-20261208-meizu-starv-air2",
       "product-20261007-nano-banana-2-1",
       "product-20261004-meta-muse-charm",
-      "product-20260929-claude-sonnet-5-5"
+      "product-20261126-nothing-ear-note"
     ]
   },
   {
@@ -18209,8 +18201,8 @@
       }
     ],
     "related": [
-      "product-20261208-meizu-starv-air2",
       "product-20261031-meta-style-sketch",
+      "product-20261208-meizu-starv-air2",
       "product-20261001-acemagic-f9a-pro-495-mini-pc",
       "product-20261205-tenku-pico-5",
       "product-20260929-claude-sonnet-5-5",
@@ -19596,11 +19588,11 @@
       "product-20261103-xreal-aura-ar-glasses",
       "product-20261025-ainote-2-ai-tablet",
       "product-20261020-bee-eclipse-frontier",
-      "product-20261004-meta-muse-charm",
       "product-20261208-meizu-starv-air2",
       "product-20261205-tenku-pico-5",
       "product-20261125-gigabyte-ai-top-aero",
-      "product-20261121-microsoft-perception"
+      "product-20261121-microsoft-perception",
+      "product-20261004-meta-muse-charm"
     ]
   },
   {
@@ -19942,13 +19934,13 @@
     ],
     "related": [
       "product-20261103-xreal-aura-ar-glasses",
-      "product-20261205-tenku-pico-5",
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261005-googlebook-gemini-laptop",
       "product-20261001-acemagic-f9a-pro-495-mini-pc",
+      "product-20261205-tenku-pico-5",
       "product-20261026-samurai-app-ai-agent-os",
       "20260506-050237",
-      "product-20261107-gemini-omni-1-2-flash",
-      "product-20261204-msi-edgemesa-n-ai-plus"
+      "product-20261107-gemini-omni-1-2-flash"
     ]
   },
   {
@@ -20088,6 +20080,74 @@
     ]
   },
   {
+    "slug": "product-20261120-msi-edgemesa-n-ai-plus",
+    "title": "MSI EdgeMesa N AI+ 1PFLOPSの小型AI PCの実力",
+    "lead": "机の上のPCで大規模モデルを動かすとき、1PFLOPSや128GBが自分の用途に届くか判断しづらくないですか。MSI EdgeMesa N AI+の性能測定条件が分かれば、購入前に確かめる点を整理できます。",
+    "preamble": "AI向けの計算資源が、サーバー室から机の上へと移りつつあります。MSIが発表した約1.3Lの小型デスクトップ「EdgeMesa N AI+」は、最大1PFLOPSのFP4演算と最大128GBのユニファイドメモリを小さな筐体に収め、ローカルでの大規模モデル実行を想定しています。一方で、価格も発売時期も明らかにされておらず、手元の仕事に本当に合うのか判断しづらい場面も増えました。その数字は、自分の使い道にとって意味のある性能なのか？ この記事を読むと、1PFLOPSや128GBといった数値がどの条件で測られたものか、従来のミニPCやGPU搭載機と何が違うのかが分かり、購入前に何を確かめるべきかを判断できます。\n\n**この記事の要点**\n\n- MSIが2026年11月19日に発表した約1.3Lの小型AIデスクトップPCで、価格や発売時期は未公表です[1]。\n- NVIDIA RTX Spark N1Xを搭載し、最大1PFLOPSのFP4 AI演算性能と最大128GBのユニファイドメモリを備えます[1]。\n- AI Pulse Cooling Systemにより最大140W TDPでの性能維持と24時間365日の安定運用が可能だといいます[1]。\n\n（最終更新：2026年11月20日）",
+    "type": "product",
+    "layer": "choose",
+    "date": "2026-12-09 10:14",
+    "readTime": "1分",
+    "category": "🎯 AIを武器にするスキル・思考法",
+    "image": "/blog-images/product-20261120-msi-edgemesa-n-ai-plus/cover.jpg",
+    "content": [
+      {
+        "section": "MSI EdgeMesa N AI+は何を発表したのか、どこまで明らかか",
+        "text": "MSIは2026年11月19日、コンパクトAIデスクトップPC「EdgeMesa N AI+」を発表しました[1]。価格や発売時期は明らかにされていません[1]。対応地域についても、公式発表に基づく報道では言及が確認できません[1]。\n\n筐体容量は約1.3Lです[1]。素材には指紋防止仕上げのアルミニウムを採用しています[1]。想定される用途は、ローカル環境での大規模AIモデルの実行やAIエージェントの開発です[1]。搭載するNVIDIA RTX Spark N1Xは、20コアのGrace CPUと6,144コアのBlackwell RTX GPUを統合し、最大1PFLOPSのFP4 AI演算性能を備えます[1]。OSはWindows 11です[1]。メモリは最大128GBのLPDDR5Xユニファイドメモリ、ストレージは最大4TBのNVMe SSDを搭載します[1]。冷却にはベイパーチャンバーとデュアルターボファンを組み合わせた「AI Pulse Cooling System」を採用し、最大140W TDPでの性能維持と24時間365日の安定運用が可能だといいます[1]。\n\n![MSI EdgeMesa N AI+は何を発表したのか、どこまで明らかかのイラスト](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/ill-1.jpg)\n\n海外の報道では、MSIが公式サイトでこの製品を掲載したことや、128GBのユニファイドメモリ、最大4TBのストレージといった仕様が伝えられています[6]。一方、価格については、海外の掲示板で利用者が推測を述べている例が見られますが、これは公式情報ではありません[6]。\n\n小さな箱の中に、かつては部屋を埋めた計算資源が収まろうとしている——そんな場面を思い浮かべると、置き場所ひとつから仕事の形が変わる予感がします。"
+      },
+      {
+        "section": "1.3Lで1PFLOPS・128GBは、あなたの作業にどう効くのか",
+        "text": "![1.3L筐体に収まるローカルAI実行環境の主要スペック](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/fig-1.svg)\n\n*図：1.3L筐体に収まるローカルAI実行環境の主要スペック（出典：[1]）*\n\nMSIのEdgeMesa N AI+は、筐体容量が約1.3Lの小型デスクトップPCです[1]。1.3Lという数字は、設置面積を抑えられる大きさを指します[1]。机の上や棚の片隅に置きやすく、AI実行環境を常設する場面に向くと考えられます[1]。\n\nAI処理性能は、最大1PFLOPSのFP4演算に対応します[1]。FP4はAI計算向けの数値形式で、1PFLOPSは1秒間に1000兆回の浮動小数点演算に相当する水準です[1]。20コアのGrace CPUと6,144コアのBlackwell RTX GPUを統合したNVIDIA RTX Spark N1Xを搭載し、この構成が性能の土台になっています[1]。\n\n![1.3Lで1PFLOPS・128GBは、あなたの作業にどう効くのかのイラスト](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/ill-2.jpg)\n\nメモリは最大128GBのLPDDR5Xユニファイドメモリです[1]。ユニファイドメモリはCPUとGPUが同じ記憶領域を共有する方式で、大規模なAIモデルをローカル環境で動かす際の容量面を支えます[1]。ストレージは最大4TBのNVMe SSDを搭載します[1]。\n\nこれら3つの数字は、ローカルAIの利用場面で次のように効いてきそうです。1.3Lの筐体に収まることで、作業スペースを圧迫せずにAI実行環境を置きやすくなります[1]。128GBのメモリは、大きなモデルを読み込む余裕につながるかもしれません[1]。1PFLOPSの演算性能は、推論やAIエージェントの開発を手元で回す場面で頼りになりそうです[1]。冷却にはベイパーチャンバーとデュアルターボファンを組み合わせた「AI Pulse Cooling System」を採用し、最大140W TDPでの性能維持と24時間365日の安定運用が可能だといいます[1]。机の引き出しを開けたら小さな計算機が住んでいた、そんな感覚に近いかもしれません。"
+      },
+      {
+        "section": "従来のミニPCと比べ、机の上のAI環境は何が変わるのか",
+        "text": "![従来ミニPCとEdgeMesa N AI+の違い](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/fig-2.svg)\n\n*図：従来ミニPCとEdgeMesa N AI+の違い（出典：[1]）*\n\n従来のミニPCは、一般的な事務作業や動画再生をこなす小型のデスクトップ機という位置づけでした。EdgeMesa N AI+は、そこに最大1PFLOPSのFP4 AI演算性能を持ち込みます[1]。20コアのGrace CPUと6,144コアのBlackwell RTX GPUを統合したNVIDIA RTX Spark N1Xを搭載し、ローカル環境での大規模AIモデルの実行やAIエージェントの開発を想定した製品です[1]。つまり、机の上に置く機器でありながら、これまで別の場所のサーバーに頼りがちだった処理を手元で担う方向へ振り向けた構成といえます。\n\nメモリは最大128GBのLPDDR5Xユニファイドメモリ、ストレージは最大4TBのNVMe SSDです[1]。筐体容量は約1.3Lで、指紋防止仕上げのアルミニウムを採用しています[1]。冷却にはベイパーチャンバーとデュアルターボファンを組み合わせた「AI Pulse Cooling System」を採用し、最大140W TDPでの性能維持と24時間365日の安定運用が可能だといいます[1]。机の上で常時動かす前提の設計が見て取れます。\n\n![従来のミニPCと比べ、机の上のAI環境は何が変わるのかのイラスト](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/ill-3.jpg)\n\nGPU搭載のデスクトップ機と比べると、別々の部品を組み合わせるのではなく、CPUとGPUを統合したSoCとユニファイドメモリを小型筐体に収めた点が特徴です[1]。OSはWindows 11で、USB 3.2 Gen 2x2 Type-CやHDMI 2.1b、10Gigabit Ethernet、Wi-Fi 7、Bluetooth 5.4を備えます[1]。既存の周辺機器やネットワークに接続する前提の構成といえそうです。価格や発売時期は明らかにされていません[1]。\n\n机の上の一台が、これまで部屋の外に置いていた計算の役割を引き受ける。そんな置き換えを想像すると、作業机の意味そのものが少し変わってくるように思えませんか。"
+      },
+      {
+        "section": "その1PFLOPSは何を測った値か、過大評価しないために何を見るか",
+        "text": "MSIのEdgeMesa N AI+は、最大1PFLOPSのFP4 AI演算性能を備えると発表されています[1]。ここで押さえておきたいのは、この数値が特定の精度に限定された値だという点です。FP4はAI演算向けの低い精度の形式であり、同じGPUでも別の精度で測れば数字は変わります。1PFLOPSという大きさは、条件を添えて読む必要があります[1]。\n\n![その1PFLOPSは何を測った値か、過大評価しないために何を見るかのイラスト](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/ill-4.jpg)\n\nメモリの128GBも、条件つきの数字です。発表では最大128GBのLPDDR5Xユニファイドメモリとされており[1]、最大という表現は構成によって容量が変わり得ることを示します。ユニファイドメモリはCPUとGPUが同じ記憶領域を共有する方式で、AIモデルを動かす際の余裕に関わりますが、実装の詳細は発表だけでは分かりません[1]。\n\nさらに、価格や発売時期は明らかにされていません[1]。1PFLOPSという数字だけを見て、実際の使い勝手や費用対効果まで決まったわけではないのです[1]。発表資料の数値は、測定条件と構成が揃って初めて意味を持ちます。手元の仕事に当てはまるかは、条件を確認してから考えたいところです。"
+      },
+      {
+        "section": "日本で広がるなら、購入前にあなたが確かめるべき点は何か",
+        "text": "![購入前に確かめる4つの確認段階](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/fig-3.svg)\n\n*図：購入前に確かめる4つの確認段階（出典：[1]）*\n\n日本でこの種の小型AI PCが広がると、これまでクラウドに預けていた大規模なAIモデルの実行やAIエージェントの開発を、手元の1.3L筐体で担う働き方が現実味を帯びてきます[1]。データを外に出さずに済む場面が増えるかもしれませんが、それは購入後に自分の環境で確かめる話です。オフィスの机の上に、これまでサーバー室にあった発想を持ち込むようなものですね。\n\n![日本で広がるなら、購入前にあなたが確かめるべき点は何かのイラスト](/blog-images/product-20261120-msi-edgemesa-n-ai-plus/ill-5.jpg)\n\n購入前に確認したい点はいくつかあります。まず価格と発売時期です。発表時点では明らかにされていません[1]。次に、最大構成の128GBメモリや4TB SSDが実際にどの構成で選べるのかという点です[1]。発表では「最大」とされており、下位構成の内容は読み取れません[1]。冷却面では、ベイパーチャンバーとデュアルターボファンを組み合わせた「AI Pulse Cooling System」により、最大140W TDPでの性能維持と24時間365日の安定運用が可能だといいます[1]。設置場所の電源や排熱、騒音が暮らしに合うかは、実機で確かめる領域です。\n\n接続面では、10Gigabit EthernetやWi-Fi 7、USB 3.2 Gen 2x2 Type-Cを4基備える点が発表されています[1]。社内ネットワークや外付け機器との相性は、購入前に自らの環境で照らし合わせたいところです。OSはWindows 11です[1]。対応するAIモデルや開発ツールの範囲は発表内容からは読み取れないため、利用予定のソフトが動くかを個別に確認する必要がありそうです。暮らしの中で道具を選ぶとき、スペック表の数字より自分の使い道を先に置く人が、結局は長く付き合えるのかもしれません。"
+      },
+      {
+        "section": "編集長の眼",
+        "text": "机の片隅に置ける約1.3Lの箱に、最大1PFLOPSのFP4演算と最大128GBのユニファイドメモリが収まる——MSIが世に送り出そうとしているEdgeMesa N AI+は、そうした製品です。たとえば研究者が自宅の書斎で大規模モデルを読み込みながら実験を回したり、小さな開発チームが事務所の机でAIエージェントの挙動を確かめたり。これまでサーバー室やクラウドに預けていた作業を、手元のWindows 11機で試せる場面が増えていきそうです。10Gigabit EthernetやWi-Fi 7を備える点も、既存のネットワークにそっと馴染む工夫と見えます。冷却や140W TDPでの安定運用といった設計は、机の上で常時動かす前提の作り手の誠実さを感じます。価格や発売時期、下位構成がまだ見えないため、手放しには語れませんが、この方向の小型機が選択肢として並び始めれば、私たちの働く場所と計算資源の距離は確かに縮まっていく。そんな景色が、少しずつ現実になっていくのだと思います。"
+      },
+      {
+        "section": "よくある質問",
+        "text": ""
+      },
+      {
+        "section": "Q. MSI EdgeMesa N AI+の価格や発売日はいつですか？",
+        "text": "発表時点では、価格も発売時期も明らかにされていません[1]。海外の掲示板で利用者が価格を推測している例は見られますが、これは公式情報ではありません[6]。続報を待つ必要がありそうです。"
+      },
+      {
+        "section": "Q. 1PFLOPSのAI性能があれば何ができますか？",
+        "text": "最大1PFLOPSのFP4 AI演算性能を備え、ローカル環境での大規模AIモデルの実行やAIエージェントの開発が想定されています[1]。ただしFP4という特定の精度に限定した値であり、実際の使い勝手は測定条件や構成を確認して判断する必要があります[1]。"
+      },
+      {
+        "section": "Q. 128GBの統合メモリはローカルAIにどう役立ちますか？",
+        "text": "最大128GBのLPDDR5Xユニファイドメモリを搭載し、CPUとGPUが同じ記憶領域を共有する方式です[1]。大規模なAIモデルをローカル環境で動かす際の容量面を支えるとされています[1]。ただし「最大」という表現の通り構成により容量は変わり得ます[1]。"
+      },
+      {
+        "section": "出典・参考資料",
+        "text": "1. [1.3Lの小型筐体で最大1PFLOPS！MSIのRTX Spark搭載ミニPC](https://pc.watch.impress.co.jp/docs/news/2157918.html)（参照日：2026年11月20日）\n6. [Discussion: MSI Debuts EdgeMesa N AI+ Mini PC With NVIDIA's Most Powerful RTX Spark N1X Chip, Packing 128 GB Unified Memory For Local AI](https://google.com/goto?url=CAESpgEBxCJF1yhgAenIcg2t1hy1NbrzEZxvPbjFE_eoSapkmipZNycYBsPs0m3qO84piehB1bAoHfBNa0_eIEYyxJUMqS8XzFphcLyPvoV9muJ9HDYO8tLHOy6ujmSrct6JMC0bnq5RggvcgW1GozWSyhoPLYu1fRAQpv4oJBWAshWjv6aYsAuO2xZg08gAjSTQ4PFAnEacjD3qk59V3zVx9VFN0nJJCs3P&gsessionid=daA_tvkyI86ZRVJnuTX8IExPRKQGrh464etslCimyjjx7_Fs-Lg9rQ)（参照日：2026年11月20日）\n\n---\n\n**記事監修：** 鈴木隆文\n\n誤りにお気づきの場合は、お問い合わせフォームからご連絡ください。"
+      }
+    ],
+    "related": [
+      "product-20261124-nothing-ear-note",
+      "product-20261202-meta-muse-charm",
+      "product-20261204-msi-edgemesa-n-ai-plus",
+      "product-20261205-tenku-pico-5",
+      "product-20261208-meizu-starv-air2",
+      "product-20261110-minisforum-t5-max-388",
+      "product-20261001-acemagic-f9a-pro-495-mini-pc",
+      "product-20261125-gigabyte-ai-top-aero"
+    ]
+  },
+  {
     "slug": "product-20261121-microsoft-perception",
     "title": "Microsoft Perception発売日と機能、AI攻撃対策を解説",
     "lead": "Microsoft Perceptionの発売日や機能範囲が分からず、導入判断を先送りしていませんか。一般提供とプレビューが混在する提供状況の内訳と、価格・対応地域の現時点の情報が分かれば、自社の運用に合うかを判断できます。",
@@ -20220,7 +20280,7 @@
       "product-20261207-gemini-4-neon-ai-mode-search",
       "product-20261124-nothing-ear-note",
       "product-20260929-claude-sonnet-5-5",
-      "product-20261107-gemini-omni-1-2-flash"
+      "product-20261120-msi-edgemesa-n-ai-plus"
     ]
   },
   {
@@ -20356,11 +20416,11 @@
       "product-20261126-nothing-ear-note",
       "product-20261127-softbank-smartglasses-hearing",
       "product-20261121-microsoft-perception",
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261208-meizu-starv-air2",
       "product-20261103-xreal-aura-ar-glasses",
       "product-20261025-ainote-2-ai-tablet",
-      "product-20261004-meta-muse-charm",
-      "product-20260927-honor-robot-phone"
+      "product-20261004-meta-muse-charm"
     ]
   },
   {
@@ -20424,11 +20484,11 @@
       "product-20261126-nothing-ear-note",
       "product-20261205-tenku-pico-5",
       "product-20261101-viture-phantom-beast-glasses",
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261112-ring-drone-cam",
       "product-20261002-legato-ai-hearing-glasses",
       "product-20261025-ainote-2-ai-tablet",
-      "product-20261204-msi-edgemesa-n-ai-plus",
-      "product-20261103-xreal-aura-ar-glasses"
+      "product-20261204-msi-edgemesa-n-ai-plus"
     ]
   },
   {
@@ -20701,9 +20761,9 @@
       "product-20261207-gemini-4-neon-ai-mode-search",
       "product-20260930-openai-dots-agents",
       "product-20261027-fancel-ai-skin-counseling",
-      "product-20261122-hermes-agent-update",
       "product-20261020-bee-eclipse-frontier",
       "product-20261121-microsoft-perception",
+      "product-20261122-hermes-agent-update",
       "product-20261105-github-copilot-fusion"
     ]
   },
@@ -20833,14 +20893,14 @@
       }
     ],
     "related": [
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261004-meta-muse-charm",
       "product-20260927-honor-robot-phone",
       "product-20261031-meta-style-sketch",
       "product-20261124-nothing-ear-note",
       "product-20261112-ring-drone-cam",
       "product-20261111-ring-drone-cam",
-      "product-20261208-meizu-starv-air2",
-      "product-20261003-meta-muse-gadgets-sdk"
+      "product-20261208-meizu-starv-air2"
     ]
   },
   {
@@ -20901,14 +20961,14 @@
       }
     ],
     "related": [
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261001-acemagic-f9a-pro-495-mini-pc",
       "product-20260927-honor-robot-phone",
       "product-20261125-gigabyte-ai-top-aero",
       "product-20261126-nothing-ear-note",
-      "product-20261205-tenku-pico-5",
       "product-20261103-xreal-aura-ar-glasses",
       "product-20261023-meta-muse-japan-launch",
-      "product-20261110-minisforum-t5-max-388"
+      "product-20261009-natura-99-ai-smart-ring"
     ]
   },
   {
@@ -20970,13 +21030,13 @@
     ],
     "related": [
       "product-20261125-gigabyte-ai-top-aero",
-      "product-20261110-minisforum-t5-max-388",
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261103-xreal-aura-ar-glasses",
       "product-20261101-viture-phantom-beast-glasses",
+      "product-20261110-minisforum-t5-max-388",
       "product-20261126-nothing-ear-note",
       "product-20261001-acemagic-f9a-pro-495-mini-pc",
-      "product-20261006-tenku-note-pro-ai",
-      "product-20261121-microsoft-perception"
+      "product-20261006-tenku-note-pro-ai"
     ]
   },
   {
@@ -21110,12 +21170,12 @@
     ],
     "related": [
       "product-20261121-microsoft-perception",
+      "product-20261120-msi-edgemesa-n-ai-plus",
       "product-20261124-nothing-ear-note",
       "product-20261103-xreal-aura-ar-glasses",
       "product-20261101-viture-phantom-beast-glasses",
       "product-20261025-ainote-2-ai-tablet",
       "product-20261020-bee-eclipse-frontier",
-      "product-20261004-meta-muse-charm",
       "product-20260927-honor-robot-phone"
     ]
   },
