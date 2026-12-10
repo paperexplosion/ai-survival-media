@@ -2414,8 +2414,8 @@
       }
     ],
     "related": [
-      "ai-copyright-basics",
       "ai-and-copyright-thinking",
+      "ai-copyright-basics",
       "ai-regulation-overview",
       "20260316-225321",
       "20260317-194054",
@@ -4742,7 +4742,7 @@
       "20260327-164958",
       "20260326-171555",
       "20260328-050246",
-      "20260305-192345"
+      "20260310-082859"
     ]
   },
   {
@@ -4793,7 +4793,7 @@
       "20260327-143431",
       "20261029-082855",
       "20260621-050244",
-      "20260409-003847"
+      "20260503-050251"
     ]
   },
   {
@@ -9266,8 +9266,8 @@
       "20261028-080631",
       "20260327-192508",
       "20260606-050334",
-      "20260517-050155",
       "20260503-050251",
+      "20260517-050155",
       "20260513-050217",
       "20260623-050206",
       "20260924-164310"
@@ -10207,8 +10207,8 @@
       "20260606-050334",
       "20261110-112200",
       "20261106-093153",
-      "ai-without-regulation",
       "eu-ai-regulation",
+      "ai-without-regulation",
       "ai-scam-ad-cases-japan",
       "youtube-ai-video-regulation",
       "20260409-003847"
@@ -18024,7 +18024,7 @@
       "ai-jobs-disappear",
       "product-20261208-meizu-starv-air2",
       "product-20261103-xreal-aura-ar-glasses",
-      "product-20261020-bee-eclipse-frontier"
+      "ai-copyright-basics"
     ]
   },
   {
@@ -18240,7 +18240,7 @@
       "20261110-112200",
       "20260417-050148",
       "20260406-050148",
-      "product-20261007-nano-banana-2-1"
+      "product-20261210-nano-banana-3"
     ]
   },
   {
@@ -18720,7 +18720,7 @@
       "product-20261208-meizu-starv-air2",
       "product-20261007-nano-banana-2-1",
       "product-20261004-meta-muse-charm",
-      "product-20260929-claude-sonnet-5-5"
+      "product-20261126-nothing-ear-note"
     ]
   },
   {
@@ -18781,14 +18781,14 @@
       }
     ],
     "related": [
+      "product-20261210-nano-banana-3",
       "product-20261031-meta-style-sketch",
       "product-20261208-meizu-starv-air2",
       "product-20261001-acemagic-f9a-pro-495-mini-pc",
       "product-20261205-tenku-pico-5",
       "product-20260929-claude-sonnet-5-5",
       "product-20261006-tenku-note-pro-ai",
-      "product-20261020-bee-eclipse-frontier",
-      "product-20261130-copilot-office-integration"
+      "product-20261020-bee-eclipse-frontier"
     ]
   },
   {
@@ -18855,12 +18855,12 @@
     "related": [
       "product-20260928-adobe-premiere-android",
       "product-20260929-claude-sonnet-5-5",
+      "product-20261210-nano-banana-3",
       "20260419-050144",
       "20260417-050148",
       "20260406-050148",
       "product-20261011-gommari-payroll-ai-agent",
-      "20260331-235920",
-      "20260331-230054"
+      "20260331-235920"
     ]
   },
   {
@@ -19073,8 +19073,8 @@
       "product-20260930-openai-dots-agents",
       "20261110-112200",
       "product-20261201-amazon-quick-suite-ai-workspace",
-      "product-20261008-chatgpt-gpt6-intelligent-ui",
       "product-20261020-bee-eclipse-frontier",
+      "product-20261008-chatgpt-gpt6-intelligent-ui",
       "product-20261207-gemini-4-neon-ai-mode-search",
       "product-20261130-copilot-office-integration"
     ]
@@ -20099,12 +20099,12 @@
     "related": [
       "product-20260927-honor-robot-phone",
       "product-20261007-nano-banana-2-1",
+      "product-20261210-nano-banana-3",
       "product-20261026-samurai-app-ai-agent-os",
-      "product-20261024-block-dessa-ai-model",
       "20260331-230054",
+      "product-20261024-block-dessa-ai-model",
       "product-20261201-amazon-quick-suite-ai-workspace",
-      "product-20261202-meta-muse-charm",
-      "product-20261101-viture-phantom-beast-glasses"
+      "product-20261202-meta-muse-charm"
     ]
   },
   {
@@ -20375,12 +20375,12 @@
     "related": [
       "20260420-050152",
       "product-20261105-github-copilot-fusion",
+      "product-20261210-nano-banana-3",
       "product-20260928-adobe-premiere-android",
       "product-20261027-fancel-ai-skin-counseling",
       "product-20261031-meta-style-sketch",
-      "product-20261008-chatgpt-gpt6-intelligent-ui",
       "ai-illustrator-unemployment-reality",
-      "eu-ai-regulation"
+      "product-20261008-chatgpt-gpt6-intelligent-ui"
     ]
   },
   {
@@ -21405,10 +21405,10 @@
       "20260518-050231",
       "product-20261108-claude-personal-finance",
       "product-20261009-natura-99-ai-smart-ring",
+      "product-20261210-nano-banana-3",
       "product-20261008-chatgpt-gpt6-intelligent-ui",
       "product-20261027-fancel-ai-skin-counseling",
-      "product-20261020-bee-eclipse-frontier",
-      "product-20260926-meta-camera-free-ai-glasses"
+      "product-20261020-bee-eclipse-frontier"
     ]
   },
   {
@@ -21478,8 +21478,8 @@
       "product-20260930-openai-dots-agents",
       "product-20261027-fancel-ai-skin-counseling",
       "product-20261121-microsoft-perception",
-      "product-20261020-bee-eclipse-frontier",
       "product-20261105-github-copilot-fusion",
+      "product-20261020-bee-eclipse-frontier",
       "product-20261122-hermes-agent-update"
     ]
   },
@@ -21893,6 +21893,74 @@
       "product-20261025-ainote-2-ai-tablet",
       "product-20261020-bee-eclipse-frontier",
       "product-20260927-honor-robot-phone"
+    ]
+  },
+  {
+    "slug": "product-20261210-nano-banana-3",
+    "title": "Nano Banana 3無料開放、画像編集は何が変わるか",
+    "lead": "無料で画像編集を試したいけれど、どこまで使えて有料プランが必要になるのか迷っていませんか。Nano Banana 3の無料で使える入り口と有料プランの条件、利用上限、公開前の確認点が分かれば、自分の作業に取り入れるか判断できます。",
+    "preamble": "画像生成AIの進化が速く、無料で使える範囲も広がっています。Googleは2026年12月、最新モデル「Nano Banana 3」を発表し、Geminiアプリなら18歳以上の全ユーザーが無料プランでも使えるとしました。一方で、仕事の資料づくりに使おうとすると、無料で使える場面と有料プランが必要な場面の線引き、利用上限の変わり方、公開前の確認事項など、判断に迷う点が少なくありません。自分の用途ではどこまで無料で使えるのか？　この記事を読むと、無料で使える入り口と有料プランが必要になる条件、利用上限の考え方、公開前に確かめるべき点が分かり、自分の作業に取り入れるかどうかを判断できます。\n\n**この記事の要点**\n\n- Googleは2026年12月8日にNano Banana 3を発表し、Geminiアプリで無料プランを含む18歳以上が利用可能[1]。\n- 画像内の物体をタップやテキスト指示で選び、他の部分に影響を与えず編集でき、レイヤー分割や隠れた部分の補完にも対応[1]。\n- Workspace関連は一部有料プラン限定で英語のみ、生成画像にはSynthIDとC2PAが付与される[1]。\n\n（最終更新：2026年12月10日）",
+    "type": "product",
+    "layer": "choose",
+    "date": "2026-12-10 11:44",
+    "readTime": "1分",
+    "category": "🎯 AIを武器にするスキル・思考法",
+    "image": "/blog-images/product-20261210-nano-banana-3/cover.jpg",
+    "content": [
+      {
+        "section": "Nano Banana 3は何が発表され、無料でどこまで使えるのか",
+        "text": "![Nano Banana 3の無料利用範囲と有料範囲](/blog-images/product-20261210-nano-banana-3/fig-1.svg)\n\n*図：Nano Banana 3の無料利用範囲と有料範囲（出典：[1]）*\n\n米Googleは2026年12月8日（現地時間）、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表しました[1]。従来の「Nano Banana 2」と比べて画像の生成品質や指示への忠実度を高め、画像内の個々の要素を精密に編集できるようにしたとされています[1]。提供は発表と同じ日から始まっており、「Gemini」アプリやGoogle検索など複数のサービスでグローバルに展開されます[1]。\n\n無料で使える範囲は、まずGeminiアプリが軸になります。無料プランを含む18歳以上の全ユーザーが利用できるとされています[1]。あわせて画像生成・編集の画面も刷新され、テンプレートを選べるギャラリーや、参照画像・好みの色・フォントを登録して繰り返し使えるスタイル機能が加わりました[1]。一度に生成できる画像は最大4枚で、有料プラン「Google AI Pro」と「Google AI Ultra」では最大10枚になります[1]。\n\n![Nano Banana 3は何が発表され、無料でどこまで使えるのかのイラスト](/blog-images/product-20261210-nano-banana-3/ill-1.jpg)\n\n一方、無料で使えない場面もあります。Google Workspace関連の「Google Pics」やドキュメント、スライド、ドライブ内での利用は、Google AI Pro、Ultra、AI Pro for Educationおよび一部のWorkspace有料プランが対象で、対応言語は英語のみです[1]。開発者向けはGemini APIの有料枠とGoogle AI Studioでの提供です[1]。生成・編集した画像には、電子透かし「SynthID」と「C2PA Content Credentials」が付与されます[1]。\n\n料金の詳細や日本での提供開始日は、この出典からは確認できません。無料で触れられる入り口が広がる一方、仕事で本格的に使う場面では有料プランの線引きが残る、という整理になりそうです。"
+      },
+      {
+        "section": "画像の要素を個別に編集できるとは、あなたの作業で何が変わるのか",
+        "text": "![個別編集の確認状況と今後の対応](/blog-images/product-20261210-nano-banana-3/fig-2.svg)\n\n*図：個別編集の確認状況と今後の対応（出典：[2][3]）*\n\n画像の要素を個別に編集できるとは、あなたの作業で何が変わるのか。この問いを考えるには、まず発表された機能の範囲を確認する必要があります。しかし、今回参照できる出典2および出典3は、いずれもGoogleの認証待ちページであり、Nano Banana 3の無料画像編集や要素の個別編集に関する記載は確認できません[2][3]。そのため、個別編集という機能が実際にどの範囲で提供されるのか、無料で利用できるのかといった点について、出典に基づいて事実を述べることはできません[2][3]。\n\n![画像の要素を個別に編集できるとは、あなたの作業で何が変わるのかのイラスト](/blog-images/product-20261210-nano-banana-3/ill-2.jpg)\n\n発表内容を正確に伝える記事では、確認できた仕様だけを扱うことが基本になります。現時点では、機能の有無や範囲を断定せず、公式の発表資料が確認でき次第、あらためて整理する必要があるとされています[2][3]。\n\nたとえば写真の中の人物だけを動かし、背景はそのまま残す——そんな編集が無料でできるなら、仕事の進め方は変わりそうです。ただし、それは確認できた仕様をもとにした想像にすぎません。要素ごとの編集が可能であれば、修正のたびに画像全体を作り直す手間は減りそうです[2][3]。一方で、対応する範囲や無料で使える条件は、出典からは判断できません[2][3]。公開されている情報の続きを待つ姿勢が、いまは現実的といえます[2][3]。"
+      },
+      {
+        "section": "無料開放は競合と何が違う。自分の作品で試す前に比べたい点",
+        "text": "![無料開放と有料プランの比較](/blog-images/product-20261210-nano-banana-3/fig-3.svg)\n\n*図：無料開放と有料プランの比較（出典：[1]）*\n\n無料開放の範囲は、他サービスとの比較で見えてくる部分があります。Nano Banana 3は、Geminiアプリで無料プランを含む18歳以上の全ユーザーが利用できると発表されました[1]。一方、有料プラン「Google AI Pro」と「Google AI Ultra」では一度に最大10枚の画像を生成でき、無料ユーザーは最大4枚です[1]。この差は、試す回数や作業の進め方に影響しそうです。\n\n![無料開放は競合と何が違う。自分の作品で試す前に比べたい点のイラスト](/blog-images/product-20261210-nano-banana-3/ill-3.jpg)\n\n編集の粒度も比較したい点です。Nano Banana 3は、画像内の物体をタップやテキスト指示で選び、他の部分に影響を与えずに編集できます[1]。1枚の画像を背景、物体、テキストなどのレイヤーに分割でき、物体の背後に隠れていた部分もAIが補完します[1]。色をカラーコードで、文字の書体をフォント名で指定できるようになり、背景が透明な画像の生成にも対応しました[1]。こうした細かい指定は、修正を重ねる場面で効いてきそうです。\n\n生成できる解像度は1Kと2Kで、最大8Kまでアップスケーリングできます[1]。複数回の編集を繰り返した際の構図や人物の一貫性、画像内の文字の描画精度も向上したといいます[1]。無料でどこまで使えるかは、こうした仕様とあわせて確認したいところです。道具の入り口が広がるほど、自分に必要な機能は何かを見極める目も試されますね。"
+      },
+      {
+        "section": "自社の資料に使うとどう変わるか、日本での実感はどこにある",
+        "text": "![Nano Banana 3の資料づくりでの変化](/blog-images/product-20261210-nano-banana-3/fig-4.svg)\n\n*図：Nano Banana 3の資料づくりでの変化（出典：[1]）*\n\n自社の資料づくりでは、写真の差し替えや図の修正に思った以上に手間がかかります。Nano Banana 3は、そうした作業の入り口を変える可能性があります。最大の特徴は、生成済みの画像を細かく編集できることです[1]。画像内の物体をタップやテキストの指示で選び、他の部分に影響を与えずに編集できます[1]。背景、物体、テキストなどのレイヤーに画像を分割することも可能で、物体の背後に隠れていた部分もAIが補完します[1]。資料の一部だけを直したい場面では、画像を作り直すのではなく該当箇所だけを差し替える進め方が現実味を帯びてきそうです。\n\n指定の精度も上がっています。色はカラーコードで、文字の書体はフォント名で指定できます[1]。背景が透明な画像の生成にも対応しました[1]。社内資料では配色や書体を統一する決まりがあることも多く、こうした指定がそのまま通じるなら、修正のたびにデザインルールを確認する手間は減りそうです。編集を繰り返した際の構図や人物の一貫性、画像内の文字の描画精度も向上したといいます[1]。\n\n![自社の資料に使うとどう変わるか、日本での実感はどこにあるのイラスト](/blog-images/product-20261210-nano-banana-3/ill-4.jpg)\n\n使える場面は広がります。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用でき、日本語版の無料版でも使えます[1]。Google Workspace関連では、Google Picsやドキュメント、スライド、ドライブ内で利用できますが、対象は一部の有料プランのユーザーで、対応言語は英語のみです[1]。日本の職場で日常的に使われるようになるまでには、言語面の広がりを待つ段階が残っているといえそうです。\n\n生成・編集した画像には、電子透かし「SynthID」と「C2PA Content Credentials」が付与されます[1]。社外に出す資料では、画像の出どころを説明できるかどうかが確認の対象になりそうです。便利さと説明責任をどう両立させるか、資料づくりの現場で試されることになりそうです。"
+      },
+      {
+        "section": "利用上限や著作権、公開前にまず何を確かめるか",
+        "text": "まず押さえておきたいのは、Nano Bananaの利用上限が固定の枚数ではなくなっている点です。以前は無料ユーザーが1日100枚、ProとUltraの加入者が1,000枚までという上限がありましたが、需要の増加を受けて、この固定の数字はアクセス段階に置き換えられました[4]。無料アカウントは「basic access」、ProとUltraは「highest access」に分類されます[4]。この変更により、Googleはサーバー負荷や需要に応じて利用状況を動的に調整できるようになりました[4]。無料ユーザーはピーク時間帯に制限を受ける可能性があり、有料加入者はよりスムーズで速いサービスを受けられるとされています[4]。\n\n![利用上限や著作権、公開前にまず何を確かめるかのイラスト](/blog-images/product-20261210-nano-banana-3/ill-5.jpg)\n\n精度については、Nano Bananaは多くの競合より速く、生成されたモデルが重要な特徴を失わないようにする点が強みだと紹介されています[4]。ただし、これは発表資料にもとづく説明であり、実際の出力の精度を筆者が試して確かめたものではありません。著作権や生成物の扱いについても、この出典には具体的な条件が示されていません。公開前にまず確かめたいのは、自分のアカウントがどのアクセス段階にあるか、ピーク時間帯に制限を受けないか、そして生成した画像を公開・商用利用する際の条件がどこに書かれているか、という点になりそうです。無料で使える範囲が広いほど、公開前の確認を後回しにしがちではないでしょうか。"
+      },
+      {
+        "section": "編集長の眼",
+        "text": "Nano Banana 3は、画像編集の入り口を大きく広げる一本になりそうです。これまで画像の一部だけを直したいときは、作り直すか、専門的な道具に頼るしかありませんでした。それがGeminiアプリで、無料プランを含む多くの人が、物体を選んで背景を残したまま編集できるようになる[1]。たとえば、商店の店主がチラシ用の写真から商品だけを差し替える。学校の先生が教材の挿し絵の文字だけを直す。会社の担当者が社内資料の図の色をカラーコードで指定して統一する[1]。こうした場面で、修正のたびに全体を作り直す手間は減っていきそうです。背景が透明な画像を生成できる点も、資料づくりの味方になりそうです[1]。一方で、Workspaceでの利用は一部の有料プランに限られ、英語のみという線引きも残ります[1]。それでも、無料で触れられる入り口が広がることは、多くの人にとって表現の幅を広げる一歩になるでしょう。使いながら自分の必要な機能を見極め、次の広がりを待つ——そんな楽しみ方ができそうです。"
+      },
+      {
+        "section": "よくある質問",
+        "text": ""
+      },
+      {
+        "section": "Q. Nano Banana 3は無料で使えますか？",
+        "text": "Geminiアプリでは、無料プランを含む18歳以上の全ユーザーが利用できると発表されています[1]。ただし、Google Workspace関連のGoogle Picsやドキュメント、スライド、ドライブ内での利用は一部の有料プランが対象で、対応言語は英語のみです[1]。"
+      },
+      {
+        "section": "Q. Nano Banana 3の利用回数に上限はありますか？",
+        "text": "以前は無料ユーザーが1日100枚、ProとUltraの加入者が1,000枚という固定の上限がありましたが、需要の増加を受けてアクセス段階に置き換えられました[4]。無料アカウントは「basic access」、ProとUltraは「highest access」に分類され、無料ユーザーはピーク時間帯に制限を受ける可能性があるとされています[4]。"
+      },
+      {
+        "section": "Q. Nano Banana 3は日本からも利用できますか？",
+        "text": "Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用でき、日本語版の無料版でも使えるとされています[1]。一方、Google Workspace関連での利用は一部の有料プランが対象で、対応言語は英語のみです[1]。日本での提供開始日の詳細は出典からは確認できません。"
+      },
+      {
+        "section": "出典・参考資料",
+        "text": "1. [Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能](https://www.itmedia.co.jp/news/article/2612/09/2000003851/)（参照日：2026年12月10日）\n2. [Google](https://google.com/goto?url=CAES0gEBxCJF19X4nRJe2xKuIln3J-zuVxzJlhH93MSRrUQzIrk2v6m7F50kRvdogvWpFjUhnwvS5-RypYhXMAhxcCPPY0BlfyG1Rs9koynDKppraOJ96PvgzkrDNf3TALkZBHAvcscPcLzlFIIIjNABoS26T5m_8q7l_Q1kFqJP4ocJkBdS_O-li0tjwjMonBoUQ5ZtvcpEzV9vsNNSqyb8Ia3GJgGBPZvA2do3mrALTm4oxaXVlsThCwZbMJOhV9F67-s9JYeOxA0KvZdIxQDl1cZZ0u0&gsessionid=gvloaqkkd4uJeHlM9Me0OZfMY52Oh3rMOLtwl5FSdRV_rbLTPBJSeg)（参照日：2026年12月10日）\n3. [Google](https://google.com/goto?url=CAESoQEBxCJF11VolFrLjNskyRTg0KVVUv2mlNAQvwx56wWT36mIIzCAtea0VYcex5mfiAUz_H2YUxoc_T6r0znsDIaaheHuqKFYjwAJPnj-oa4SrZnh2pj8NCd49zh55rqxu7s6tH_4fD9JYAMdLTEYa1cpLsgxx3efo9nF1oYyMjmKe9v-qA7QpEH80iI-HxuLLnSK1rDJozF_WicSsOBb6WdmIw&gsessionid=gvloaqkkd4uJeHlM9Me0OZfMY52Oh3rMOLtwl5FSdRV_rbLTPBJSeg)（参照日：2026年12月10日）\n4. [Nano Banana AI Daily Limit: How Many Images Can You Generate With Google Gemini? Full Guide To Free, Pro And Ultra Access](https://google.com/goto?url=CAES3gEBxCJF1-i30GhRlzuv-B4WAVlRFHrDKPqHKpR81ippqUGfegvLYry-FYo_3I-kvP0kuD5rgiCEOIQ7JS5JG9KgEIMH5ODC1moblvVESxAnHiVqaHbls4f7aG-9CZnfOcRPcY2B4dFa4C0BTLGauEr_j2u4b8wsWPYENQ97eQs9i5-LL3mOfPBNeh_v9Z4b7octS1Spntbyl1n9v2mIhGkvWVO2sboiSn0vUIv0vfOYYlwkAg1sYc68jeMzcQrwdFybDUhwyMmnDRT7nLVloQOPa1bE7q323A-I175MON0&gsessionid=gvloaqkkd4uJeHlM9Me0OZfMY52Oh3rMOLtwl5FSdRV_rbLTPBJSeg)（参照日：2026年12月10日）\n\n---\n\n**記事監修：** 鈴木隆文\n\n誤りにお気づきの場合は、お問い合わせフォームからご連絡ください。"
+      }
+    ],
+    "related": [
+      "product-20261007-nano-banana-2-1",
+      "product-20261107-gemini-omni-1-2-flash",
+      "product-20261008-chatgpt-gpt6-intelligent-ui",
+      "product-20261031-meta-style-sketch",
+      "product-20260929-claude-sonnet-5-5",
+      "product-20261130-copilot-office-integration",
+      "line-stamp-ai-kisei",
+      "ai-ongaku-chosakuken"
     ]
   },
   {
