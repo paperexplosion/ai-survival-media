@@ -1,12 +1,12 @@
 // Google ニュース用サイトマップ（公開から48時間以内の記事のみ。Google の仕様）
-import { getAllBlogPosts } from '@/lib/blog-posts';
+import { getAllBlogPosts, isNoindex } from '@/lib/blog-posts';
 import { SITE_NAME, SITE_URL, escapeXml, toIsoJst } from '@/lib/seo';
 
 export const revalidate = 3600;
 
 export function GET() {
   const now = Date.now();
-  const recent = getAllBlogPosts().filter((p) => {
+  const recent = getAllBlogPosts().filter((p) => !isNoindex(p.slug)).filter((p) => {
     const t = new Date(toIsoJst(p.date) || p.date).getTime();
     return !isNaN(t) && now - t <= 48 * 3600 * 1000 && now - t >= -3600 * 1000;
   });

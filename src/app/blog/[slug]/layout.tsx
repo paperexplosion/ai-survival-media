@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getBlogPost } from "@/lib/blog-posts";
+import { getBlogPost, isNoindex } from "@/lib/blog-posts";
 import {
   AUTHOR_URL, EDITOR_LD, ORGANIZATION_LD, SITE_NAME, SITE_SHORT_NAME, SITE_URL,
   absUrl, categorySlug, extractFaq, plain, postType, toIsoJst,
@@ -29,6 +29,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
       publishedTime: published, modifiedTime: modified, authors: [AUTHOR_URL], section,
     },
     twitter: { card: "summary_large_image", title, description, images },
+    ...(isNoindex(post.slug) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 
