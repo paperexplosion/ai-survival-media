@@ -125,6 +125,7 @@ AIの出力をそのまま納品すると、誤情報のチェックなしの納
 - [AI副業診断の使い方｜自分に合う仕事の選び方](/blog/ai-side-business-diagnosis)
 - [副業 在宅AIの始め方：種類と手順を一次資料で確認](/blog/work-from-home-ai-side-job)
 - [AIビジネス副業の種類と立ち上げ方｜数字の根拠まで解説](/blog/ai-business-side-job)
+- [AI副業 初心者におすすめの種類と最初の一歩](/blog/ai-side-business-beginner-recommend)
 ## 出典・参考資料
 
 1. [副業12個やってみた体験談とリアルな収益｜AI活用法と私の気づき【副業初心者】](https://note.com/makari_5108010/n/nc2255c892260)（参照日：2026年10月3日）
